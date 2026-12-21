@@ -1,22 +1,20 @@
-# [Projekttitel]
+# AIGUW - 3D Game Character creation
 
 > **Vorlage AIGUW – Dein Stil, dein Bildmodell (HSLU)**
 > Ersetze alles in [eckigen Klammern] und lösche die Hinweise in den `>`-Blöcken vor der Abgabe.
 > Ziel: Jemand, der nicht im Kurs war, kann deinen Weg vom Dataset zum Bildmodell nachvollziehen – inklusive der Umwege.
 
-**Name:** [Vorname Nachname]  
-**Modul:** AIGUW · HSLU · [Semester]  
-**Modell-Typ:** LoRA auf [Basismodell, z. B. SDXL / Flux / …]
+**Name:** Mikael Jed Cruz 
+**Modul:** AIGUW · HSLU · Semester 3 
+**Modell-Typ:** LoRA auf Flux
 
 ![Titelbild: dein bestes Resultat](outputs/titelbild.png)
 
 ---
 
-## 1. Idee & Kontext
+## 1. Idea & Context
 
-> 3–5 Sätze. Was soll dein Modell können? Für welches Medium bzw. welchen Kontext (Game, UX, Web, …)? Warum gerade dieser Stil / dieses Konzept?
-
-[Text]
+The goal would be to create a model which can generate 3D characters based on an original design I created for a video game project I'm working on outside of the curriculum. The OC was created in Blender and textured in Substance Painter. The model should be able to capture and match certain details such as the texture of the character's "skin", character's eyes etc, to keep the general aesthetic of the characters similar and ready to implement with minor tweaks. The workflow should also be autonomous, with the possibility of human input to come in between to adjust and customize during the process.
 
 ---
 
@@ -26,19 +24,20 @@
 
 | | |
 |---|---|
-| Anzahl Bilder | [z. B. 32] |
-| Quelle | [eigene Fotos / eigene Zeichnungen / …] |
-| Auflösung / Format | [z. B. 1024×1024, zugeschnitten] |
-| Trigger-Wort | [z. B. `mystyle`] |
+| Number of Pictures | 26 |
+| Source | 3D Renders of my character via Blender + 2D sketches |
+| Format | 1920 x 1080 |
+| Trigger-word | vdo_style |
 
 **Auszug aus dem Dataset:**
 
 ![Dataset-Auszug](dataset/uebersicht.png)
 
 **Captioning:** [Wie hast du die Bilder beschrieben – manuell, automatisch, gemischt? Ein bis zwei Beispiel-Captions.]
+On creating the dataset, I prefixed the caption with the trigger word for all but one of the training data to be kept as the baseline. I added certain details to keep the burlap/rugged/Burton-esque style, and omitted some to ensure that I can swap colors, limb proportions, expressions and poses.    
 
 ```text
-[Beispiel-Caption]
+vdostyle, 3D render, yellow voodoo doll, oversized head, mischievous grin, holding a tiny rusted sword, three-quarter view, plain grey background
 ```
 
 **Kuratierung:** [Was hast du aussortiert und warum? Was macht dein Dataset konsistent?]
@@ -49,22 +48,22 @@
 
 > Die wichtigsten Einstellungen – kein vollständiger Config-Dump nötig. Die Config-Datei kannst du unter `training/` ablegen.
 
-| Parameter | Wert |
+| Parameter | Value |
 |---|---|
-| Basismodell | [ ] |
-| Tool | [z. B. AI-Toolkit, Kohya, …] |
-| Steps / Epochen | [ ] |
+| Basismodell | FLUX1 |
+| Tool | AI-Toolkit |
+| Steps | 2.5k |
 | Learning Rate | [ ] |
 | Rank / Alpha | [ ] |
-| Trainingsdauer | [ ] |
+| Trainingsdauer | est. 2.5h |
 
-**Verlauf:** Testbilder über die Epochen hinweg
+**Progress:** Testbilder über die Epochen hinweg
 
 ![Testbilder pro Epoche](training/epochen-vergleich.png)
 
 ---
 
-## 4. Iterationen
+## 4. Iterations
 
 > Der wichtigste Teil. Was hat nicht funktioniert, was hast du daraufhin geändert, und was hat es gebracht?
 
