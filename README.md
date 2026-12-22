@@ -79,22 +79,25 @@ I added certain details to keep the burlap/rugged/Burton-esque style, and omitte
 - **Changes for the next trial:** Currently, this was with a low number of steps, will try with a higher step count.
 
 ### Trial 3
-- **Setup:** 2nd attempt at making the red teddy voodoo doll
-- **Observation:** It looks much more accurate to my vision and took a lot more details from the LoRA.
-- **Changes for the next trial:** Currently, this was with a low number of steps, will try with a higher step count.
-
+- **Setup:** 3rd attempt + 3D workflow
+- **Observation:** Adding a 3D workflow to automate the whole process worked out well. 
+- **Changes for the next trial:** -
+  
 ---
 
 ## 5. Results & Workflow
 
 **Ausgewählte Outputs:**
 
-![Resultat 1](outputs/resultat-1.png)
-![Resultat 2](outputs/resultat-2.png)
+![Result 1](outputs/resultat-1.png)
+![Result 2](outputs/resultat-2.png)
+![Result 3 - Imported to Blender](outputs/resultat-3.png)
 
-**ComfyUI-Workflow:** [`workflows/workflow.json`](workflows/workflow.json)
+**ComfyUI-Workflow:** [`workflows/workflow.json`](workflows/lora-2-reference-2-3d-v2.json)
 
-![Screenshot des Workflows](workflows/workflow.png)
+![Screenshot of Workflow 1 - Character Generation](workflows/workflow1.png)
+![Screenshot of Workflow 2 - Character Modification](workflows/workflow2.png)
+![Screenshot of Workflow 3 - 3D Generation of character](workflows/workflow3.png)
 
 [Kurz: Wie ist der Workflow aufgebaut? Welche Prompts, Gewichtung des LoRA, besondere Nodes?]
 
