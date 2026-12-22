@@ -1,8 +1,8 @@
 # AIGUW - 3D Game Character creation
 
 **Name:** Mikael Jed Cruz 
-**Modul:** AIGUW · HSLU · Semester 3 
-**Modell-Typ:** LoRA auf Flux
+**Module:** AIGUW · HSLU · Semester 3 
+**Model Type:** LoRA on Flux
 
 ![Titelbild: dein bestes Resultat](outputs/titelbild.png)
 
@@ -23,9 +23,9 @@ The goal would be to create a model which can generate 3D characters based on an
 | Format | 1920 x 1080 |
 | Trigger-word | vdo_style |
 
-**Auszug aus dem Dataset:**
+**Excerpt from the Dataset:**
 
-![Dataset-Auszug](dataset/uebersicht.png)
+![Dataset-Excerpt](dataset/uebersicht.png)
 
 **Captioning:** 
 On creating the dataset, I prefixed the caption with the trigger word for all but one of the training data to be kept as the baseline.
@@ -48,9 +48,9 @@ I added certain details to keep the burlap/rugged/Burton-esque style, and omitte
 | Basismodell | FLUX1 |
 | Tool | AI-Toolkit |
 | Steps | 2.5k |
-| Learning Rate | [ ] |
-| Rank / Alpha | [ ] |
-| Trainingsdauer | est. 2.5h |
+| Learning Rate | 250 |
+| Rank / Alpha | 32 |
+| Training Duration | est. 2.5h |
 
 **Progress:** Test images over different training generations
 
@@ -98,7 +98,7 @@ The workflow can be split up into 3 steps:
 
 Currently, each step can also be run exclusively via a menu toggle option at the beginning of the Workflow, so users can run whichever step they need independently.
 
-**Model-Data:** [Link zum LoRA, z. B. Hugging Face oder SWITCHdrive]
+**Model-Data:** [Link to the LoRA]
 
 > Unfortunately lost the .safetensors files from my training, might update soon
 
