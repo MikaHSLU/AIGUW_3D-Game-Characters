@@ -33,20 +33,21 @@ The goal would be to create a model which can generate 3D characters based on an
 
 ![Dataset-Auszug](dataset/uebersicht.png)
 
-**Captioning:** [Wie hast du die Bilder beschrieben – manuell, automatisch, gemischt? Ein bis zwei Beispiel-Captions.]
-On creating the dataset, I prefixed the caption with the trigger word for all but one of the training data to be kept as the baseline. I added certain details to keep the burlap/rugged/Burton-esque style, and omitted some to ensure that I can swap colors, limb proportions, expressions and poses.    
+**Captioning:** 
+On creating the dataset, I prefixed the caption with the trigger word for all but one of the training data to be kept as the baseline.
 
 ```text
 vdostyle, 3D render, yellow voodoo doll, oversized head, mischievous grin, holding a tiny rusted sword, three-quarter view, plain grey background
 ```
 
-**Kuratierung:** [Was hast du aussortiert und warum? Was macht dein Dataset konsistent?]
+**Curation:**
+
+I added certain details to keep the burlap/rugged/Burton-esque style, and omitted some to ensure that I can swap colors, limb proportions, expressions and poses.    
 
 ---
 
 ## 3. Training
 
-> Die wichtigsten Einstellungen – kein vollständiger Config-Dump nötig. Die Config-Datei kannst du unter `training/` ablegen.
 
 | Parameter | Value |
 |---|---|
@@ -57,31 +58,34 @@ vdostyle, 3D render, yellow voodoo doll, oversized head, mischievous grin, holdi
 | Rank / Alpha | [ ] |
 | Trainingsdauer | est. 2.5h |
 
-**Progress:** Testbilder über die Epochen hinweg
+**Progress:** Test images over different training generations
 
-![Testbilder pro Epoche](training/epochen-vergleich.png)
+![Test images per generation](training/epochen-vergleich.png)
 
 ---
 
 ## 4. Iterations
 
-> Der wichtigste Teil. Was hat nicht funktioniert, was hast du daraufhin geändert, und was hat es gebracht?
 
-### Versuch 1
-- **Setup:** [ ]
-- **Beobachtung:** [ ]
-- **Änderung für den nächsten Versuch:** [ ]
 
-### Versuch 2
-- **Setup:** [ ]
-- **Beobachtung:** [ ]
-- **Änderung für den nächsten Versuch:** [ ]
+### Trial 1
+- **Setup:** An attempt to make a red teddy bear voodoo doll
+- **Observation:** Somehow, it did not adapt the style at all
+- **Changes for the next trial:** The issue turned out to be a singular missing "_" (underscore) in my trigger word, thus it did not apply the LoRA properly
 
-[… weitere Versuche nach Bedarf]
+### Trial 2
+- **Setup:** 2nd attempt at making the red teddy voodoo doll
+- **Observation:** It looks much more accurate to my vision and took a lot more details from the LoRA.
+- **Changes for the next trial:** Currently, this was with a low number of steps, will try with a higher step count.
+
+### Trial 3
+- **Setup:** 2nd attempt at making the red teddy voodoo doll
+- **Observation:** It looks much more accurate to my vision and took a lot more details from the LoRA.
+- **Changes for the next trial:** Currently, this was with a low number of steps, will try with a higher step count.
 
 ---
 
-## 5. Resultate & Workflow
+## 5. Results & Workflow
 
 **Ausgewählte Outputs:**
 
