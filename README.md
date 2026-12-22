@@ -1,9 +1,5 @@
 # AIGUW - 3D Game Character creation
 
-> **Vorlage AIGUW – Dein Stil, dein Bildmodell (HSLU)**
-> Ersetze alles in [eckigen Klammern] und lösche die Hinweise in den `>`-Blöcken vor der Abgabe.
-> Ziel: Jemand, der nicht im Kurs war, kann deinen Weg vom Dataset zum Bildmodell nachvollziehen – inklusive der Umwege.
-
 **Name:** Mikael Jed Cruz 
 **Modul:** AIGUW · HSLU · Semester 3 
 **Modell-Typ:** LoRA auf Flux
@@ -19,8 +15,6 @@ The goal would be to create a model which can generate 3D characters based on an
 ---
 
 ## 2. Dataset
-
-> Was hast du gesammelt, woher stammt es, und wie hast du es aufbereitet?
 
 | | |
 |---|---|
@@ -66,8 +60,6 @@ I added certain details to keep the burlap/rugged/Burton-esque style, and omitte
 
 ## 4. Iterations
 
-
-
 ### Trial 1
 - **Setup:** An attempt to make a red teddy bear voodoo doll
 - **Observation:** Somehow, it did not adapt the style at all
@@ -87,7 +79,7 @@ I added certain details to keep the burlap/rugged/Burton-esque style, and omitte
 
 ## 5. Results & Workflow
 
-**Ausgewählte Outputs:**
+**Chosen Results:**
 
 ![Result 1](outputs/resultat-1.png)
 ![Result 2](outputs/resultat-2.png)
@@ -99,9 +91,14 @@ I added certain details to keep the burlap/rugged/Burton-esque style, and omitte
 ![Screenshot of Workflow 2 - Character Modification](workflows/workflow2.png)
 ![Screenshot of Workflow 3 - 3D Generation of character](workflows/workflow3.png)
 
-[Kurz: Wie ist der Workflow aufgebaut? Welche Prompts, Gewichtung des LoRA, besondere Nodes?]
+The workflow can be split up into 3 steps:
+Step 1 - Generation of a different character via prompt (choosing step between 500-2250, whichever fits best)
+Step 2 - Modification of details of the previously generated character in step 1
+Step 3 - 3D generation of the character model. It can then be exported as an .fbx/.glb file and imported into Blender. 
 
-**Modell-Datei:** [Link zum LoRA, z. B. Hugging Face oder SWITCHdrive]
+Currently, each step can also be run exclusively via a menu toggle option at the beginning of the Workflow, so users can run whichever step they need independently.
+
+**Model-Data:** [Link zum LoRA, z. B. Hugging Face oder SWITCHdrive]
 
 > Die `.safetensors`-Datei gehört **nicht** ins Repo (GitHub blockt Dateien über 100 MB) – stattdessen hier verlinken.
 
@@ -109,19 +106,16 @@ I added certain details to keep the burlap/rugged/Burton-esque style, and omitte
 
 ## 6. Learnings
 
-> 3–5 Punkte. Was würdest du beim nächsten Mal anders machen? Was hat dich überrascht?
 
-- [ ]
-- [ ]
-- [ ]
+- Time, time, time. Creating Training data and creating iterations of the generated models needs a lot of time, and this should be planned carefully to meet deadlines. 
+- Proper documentation of your steps, settings, workflows and prompts help out with future headaches.
+- Although a lot of the workflow has been automated, there is still room for improvement (eg. between each step, the user still needs to manually upload the generated image from the previous step into ComfyUI)
 
 ---
 
-## Rechte & Sichtbarkeit
+## Rights & Visibility
 
-> Das Repo ist **öffentlich**. Privat nur in begründeten Ausnahmen – nach Absprache mit den Dozierenden; dann lädst du sie als Collaborators ein.
-> Begründete Ausnahmen sind z. B.: erkennbare Personen ohne Einverständnis zur Veröffentlichung, Material Dritter, Auftrags- oder NDA-Arbeiten.
-> Alternativ: Repo öffentlich lassen und nur einen unkritischen Auszug des Datasets zeigen.
+The repository is public. Since all rights belong to me and all images in the dataset are my own creations, there are no third-party rights, NDA restrictions, or privacy concerns, and no exception is needed.
 
-- Bildrechte am Dataset: [eigene Bilder / mit Einverständnis von … / …]
-- Sichtbarkeit des Repos: [öffentlich / privat, weil …]
+- Rights on the Dataset: Images used for the training were drawings / 3D models created by myself
+- Visibility of Repo: public
