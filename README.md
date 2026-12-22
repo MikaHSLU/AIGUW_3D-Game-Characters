@@ -1,8 +1,8 @@
 # AIGUW - 3D Game Character creation
 
-**Name:** Mikael Jed Cruz 
-**Module:** AIGUW · HSLU · Semester 3 
-**Model Type:** LoRA on Flux
+- **Name:** Mikael Jed Cruz 
+- **Module:** AIGUW · HSLU · Semester 3 
+- **Model Type:** LoRA on Flux
 
 ![Titelbild: dein bestes Resultat](outputs/titelbild.png)
 
