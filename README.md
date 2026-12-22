@@ -81,7 +81,7 @@ I added certain details to keep the burlap/rugged/Burton-esque style, and omitte
 
 **Chosen Results:**
 
-![Result 1](outputs/resultat-.png)
+![Result 1](outputs/resultat-1.png)
 ![Result 2](outputs/resultat-2.png)
 ![Result 3 - Imported to Blender](outputs/resultat-3.png)
 
