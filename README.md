@@ -81,7 +81,7 @@ I added certain details to keep the burlap/rugged/Burton-esque style, and omitte
 
 **Chosen Results:**
 
-![Result 1](outputs/resultat-1.png)
+![Result 1](outputs/resultat-.png)
 ![Result 2](outputs/resultat-2.png)
 ![Result 3 - Imported to Blender](outputs/resultat-3.png)
 
@@ -92,15 +92,15 @@ I added certain details to keep the burlap/rugged/Burton-esque style, and omitte
 ![Screenshot of Workflow 3 - 3D Generation of character](workflows/workflow3.png)
 
 The workflow can be split up into 3 steps:
-Step 1 - Generation of a different character via prompt (choosing step between 500-2250, whichever fits best)
-Step 2 - Modification of details of the previously generated character in step 1
-Step 3 - 3D generation of the character model. It can then be exported as an .fbx/.glb file and imported into Blender. 
+- Step 1 - Generation of a different character via prompt (choosing step between 500-2250, whichever fits best)
+- Step 2 - Modification of details of the previously generated character in step 1
+- Step 3 - 3D generation of the character model. It can then be exported as an .fbx/.glb file and imported into Blender. 
 
 Currently, each step can also be run exclusively via a menu toggle option at the beginning of the Workflow, so users can run whichever step they need independently.
 
 **Model-Data:** [Link zum LoRA, z. B. Hugging Face oder SWITCHdrive]
 
-> Die `.safetensors`-Datei gehört **nicht** ins Repo (GitHub blockt Dateien über 100 MB) – stattdessen hier verlinken.
+> Unfortunately lost the .safetensors files from my training, might update soon
 
 ---
 
