@@ -1,0 +1,126 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2908
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red205\green205\blue202;\red54\green194\blue161;
+\red193\green125\blue97;\red168\green198\blue149;\red75\green144\blue211;\red215\green215\blue211;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;\cssrgb\c84034\c84029\c82985;\cssrgb\c24253\c79515\c69286;
+\cssrgb\c80698\c56501\c45688;\cssrgb\c71233\c80991\c65078;\cssrgb\c35830\c63682\c85993;\cssrgb\c87205\c87200\c86116;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf2 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 ---\
+\strokec4 job\strokec3 : \strokec5 "extension"\strokec3 \
+\strokec4 config\strokec3 :\
+  \strokec4 name\strokec3 : \strokec5 "mika_frogprince_flux1_vdo_style"\strokec3 \
+  \strokec4 process\strokec3 :\
+    - \strokec4 type\strokec3 : \strokec5 "diffusion_trainer"\strokec3 \
+      \strokec4 training_folder\strokec3 : \strokec5 "/app/ai-toolkit/models/loras"\strokec3 \
+      \strokec4 sqlite_db_path\strokec3 : \strokec5 "./aitk_db.db"\strokec3 \
+      \strokec4 device\strokec3 : \strokec5 "cuda"\strokec3 \
+      \strokec4 trigger_word\strokec3 : \strokec5 "vdo_style"\strokec3 \
+      \strokec4 performance_log_every\strokec3 : \strokec6 10\strokec3 \
+      \strokec4 network\strokec3 :\
+        \strokec4 type\strokec3 : \strokec5 "lora"\strokec3 \
+        \strokec4 linear\strokec3 : \strokec6 32\strokec3 \
+        \strokec4 linear_alpha\strokec3 : \strokec6 32\strokec3 \
+        \strokec4 conv\strokec3 : \strokec6 16\strokec3 \
+        \strokec4 conv_alpha\strokec3 : \strokec6 16\strokec3 \
+        \strokec4 lokr_full_rank\strokec3 : \strokec7 true\strokec3 \
+        \strokec4 lokr_factor\strokec3 : \strokec6 -1\strokec3 \
+        \strokec4 network_kwargs\strokec3 :\
+          \strokec4 ignore_if_contains\strokec3 : \strokec8 []\strokec3 \
+      \strokec4 save\strokec3 :\
+        \strokec4 dtype\strokec3 : \strokec5 "bf16"\strokec3 \
+        \strokec4 save_every\strokec3 : \strokec6 250\strokec3 \
+        \strokec4 max_step_saves_to_keep\strokec3 : \strokec6 4\strokec3 \
+        \strokec4 save_format\strokec3 : \strokec5 "diffusers"\strokec3 \
+        \strokec4 push_to_hub\strokec3 : \strokec7 false\strokec3 \
+      \strokec4 datasets\strokec3 :\
+        - \strokec4 folder_path\strokec3 : \strokec5 "/app/ai-toolkit/datasets/mika_fp"\strokec3 \
+          \strokec4 mask_path\strokec3 : \strokec7 null\strokec3 \
+          \strokec4 mask_min_value\strokec3 : \strokec6 0.1\strokec3 \
+          \strokec4 default_caption\strokec3 : \strokec5 ""\strokec3 \
+          \strokec4 caption_ext\strokec3 : \strokec5 "txt"\strokec3 \
+          \strokec4 caption_dropout_rate\strokec3 : \strokec6 0.05\strokec3 \
+          \strokec4 cache_latents_to_disk\strokec3 : \strokec7 false\strokec3 \
+          \strokec4 is_reg\strokec3 : \strokec7 false\strokec3 \
+          \strokec4 network_weight\strokec3 : \strokec6 1\strokec3 \
+          \strokec4 resolution\strokec3 :\
+            - \strokec6 512\strokec3 \
+            - \strokec6 768\strokec3 \
+            - \strokec6 1024\strokec3 \
+          \strokec4 controls\strokec3 : \strokec8 []\strokec3 \
+          \strokec4 shrink_video_to_frames\strokec3 : \strokec7 true\strokec3 \
+          \strokec4 num_frames\strokec3 : \strokec6 1\strokec3 \
+          \strokec4 flip_x\strokec3 : \strokec7 false\strokec3 \
+          \strokec4 flip_y\strokec3 : \strokec7 false\strokec3 \
+          \strokec4 num_repeats\strokec3 : \strokec6 1\strokec3 \
+      \strokec4 train\strokec3 :\
+        \strokec4 batch_size\strokec3 : \strokec6 1\strokec3 \
+        \strokec4 bypass_guidance_embedding\strokec3 : \strokec7 false\strokec3 \
+        \strokec4 steps\strokec3 : \strokec6 3000\strokec3 \
+        \strokec4 gradient_accumulation\strokec3 : \strokec6 1\strokec3 \
+        \strokec4 train_unet\strokec3 : \strokec7 true\strokec3 \
+        \strokec4 train_text_encoder\strokec3 : \strokec7 false\strokec3 \
+        \strokec4 gradient_checkpointing\strokec3 : \strokec7 true\strokec3 \
+        \strokec4 noise_scheduler\strokec3 : \strokec5 "flowmatch"\strokec3 \
+        \strokec4 optimizer\strokec3 : \strokec5 "adamw8bit"\strokec3 \
+        \strokec4 timestep_type\strokec3 : \strokec5 "sigmoid"\strokec3 \
+        \strokec4 content_or_style\strokec3 : \strokec5 "balanced"\strokec3 \
+        \strokec4 optimizer_params\strokec3 :\
+          \strokec4 weight_decay\strokec3 : \strokec6 0.0001\strokec3 \
+        \strokec4 unload_text_encoder\strokec3 : \strokec7 false\strokec3 \
+        \strokec4 cache_text_embeddings\strokec3 : \strokec7 false\strokec3 \
+        \strokec4 lr\strokec3 : \strokec6 0.0001\strokec3 \
+        \strokec4 ema_config\strokec3 :\
+          \strokec4 use_ema\strokec3 : \strokec7 false\strokec3 \
+          \strokec4 ema_decay\strokec3 : \strokec6 0.99\strokec3 \
+        \strokec4 skip_first_sample\strokec3 : \strokec7 false\strokec3 \
+        \strokec4 force_first_sample\strokec3 : \strokec7 false\strokec3 \
+        \strokec4 disable_sampling\strokec3 : \strokec7 false\strokec3 \
+        \strokec4 dtype\strokec3 : \strokec5 "bf16"\strokec3 \
+        \strokec4 diff_output_preservation\strokec3 : \strokec7 false\strokec3 \
+        \strokec4 diff_output_preservation_multiplier\strokec3 : \strokec6 1\strokec3 \
+        \strokec4 diff_output_preservation_class\strokec3 : \strokec5 "person"\strokec3 \
+        \strokec4 switch_boundary_every\strokec3 : \strokec6 1\strokec3 \
+        \strokec4 loss_type\strokec3 : \strokec5 "mse"\strokec3 \
+      \strokec4 logging\strokec3 :\
+        \strokec4 log_every\strokec3 : \strokec6 1\strokec3 \
+        \strokec4 use_ui_logger\strokec3 : \strokec7 true\strokec3 \
+      \strokec4 model\strokec3 :\
+        \strokec4 name_or_path\strokec3 : \strokec5 "black-forest-labs/FLUX.1-dev"\strokec3 \
+        \strokec4 quantize\strokec3 : \strokec7 true\strokec3 \
+        \strokec4 qtype\strokec3 : \strokec5 "qfloat8"\strokec3 \
+        \strokec4 quantize_te\strokec3 : \strokec7 true\strokec3 \
+        \strokec4 qtype_te\strokec3 : \strokec5 "qfloat8"\strokec3 \
+        \strokec4 arch\strokec3 : \strokec5 "flux"\strokec3 \
+        \strokec4 low_vram\strokec3 : \strokec7 false\strokec3 \
+        \strokec4 model_kwargs\strokec3 : \strokec8 \{\}\strokec3 \
+        \strokec4 compile\strokec3 : \strokec7 false\strokec3 \
+      \strokec4 sample\strokec3 :\
+        \strokec4 sampler\strokec3 : \strokec5 "flowmatch"\strokec3 \
+        \strokec4 sample_every\strokec3 : \strokec6 250\strokec3 \
+        \strokec4 sample_start_step\strokec3 : \strokec6 0\strokec3 \
+        \strokec4 width\strokec3 : \strokec6 1024\strokec3 \
+        \strokec4 height\strokec3 : \strokec6 1024\strokec3 \
+        \strokec4 samples\strokec3 :\
+          - \strokec4 prompt\strokec3 : \strokec5 "vdo_style, 3D render, tall blue voodoo doll, lanky limbs, grumpy expression, A-pose, front view, plain grey background"\strokec3 \
+          - \strokec4 prompt\strokec3 : \strokec5 "vdo_style, 3D render, short round red voodoo doll, stubby arms, tiny crooked wings, back view, plain grey background"\strokec3 \
+          - \strokec4 prompt\strokec3 : \strokec5 "a vdo_style, 3D render, yellow voodoo doll, oversized head, mischievous grin, holding a tiny rusted sword, three-quarter view, plain grey background is a DJ at a night club, fish eye lens, smoke machine, lazer lights, holding a martini"\strokec3 \
+          - \strokec4 prompt\strokec3 : \strokec5 "vdo_style, 3D render, close-up of a purple voodoo doll's face, mismatched button eyes, silver pin in cheek, soft studio lighting"\strokec3 \
+          - \strokec4 prompt\strokec3 : \strokec5 "vdo_style, 2D sketch, slender green voodoo doll, wide scared eyes, standing pose, white background"\strokec3 \
+          - \strokec4 prompt\strokec3 : \strokec5 "vdo_style, 3D render, a frog knight wearing rusted armor, front view, plain grey background"\strokec3 \
+          - \strokec4 prompt\strokec3 : \strokec5 "3D render, a simple green voodoo doll, front view, plain grey background"\strokec3 \
+        \strokec4 neg\strokec3 : \strokec5 ""\strokec3 \
+        \strokec4 seed\strokec3 : \strokec6 42\strokec3 \
+        \strokec4 walk_seed\strokec3 : \strokec7 true\strokec3 \
+        \strokec4 guidance_scale\strokec3 : \strokec6 4\strokec3 \
+        \strokec4 sample_steps\strokec3 : \strokec6 30\strokec3 \
+        \strokec4 num_frames\strokec3 : \strokec6 1\strokec3 \
+        \strokec4 fps\strokec3 : \strokec6 1\strokec3 \
+\strokec4 meta\strokec3 :\
+  \strokec4 name\strokec3 : \strokec5 "[name]"\strokec3 \
+  \strokec4 version\strokec3 : \strokec5 "1.0"\strokec3 \
+\
+}
