@@ -100,7 +100,7 @@ Currently, each step can also be run exclusively via a menu toggle option at the
 
 **Model-Data:** [Link to the LoRA]
 
-> Unfortunately lost the .safetensors files from my training, might update soon
+> https://1drv.ms/u/c/3500218e2c599428/IQB8QNz7K4lHSagkWxCH0JVAASedchXQOXFbJ4hRTV-7SP4?e=chuwSj
 
 ---
 
